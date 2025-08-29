@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Student Life Toolkit Design System */
+
+@layer base {
+  :root {
+    /* Base colors - calming and focused */
+    --background: 250 100% 99%;
+    --foreground: 230 25% 15%;
+
+    /* Card and surface colors */
+    --card: 0 0% 100%;
+    --card-foreground: 230 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 25% 15%;
+
+    /* Primary - Focus Blue for productivity */
+    --primary: 210 100% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 210 100% 95%;
+    --primary-glow: 210 100% 75%;
+
+    /* Secondary - Warm accent */
+    --secondary: 250 50% 96%;
+    --secondary-foreground: 230 25% 25%;
+
+    /* Muted tones */
+    --muted: 250 50% 96%;
+    --muted-foreground: 230 15% 55%;
+
+    /* Accent - Success green */
+    --accent: 150 60% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Status colors */
+    --success: 150 60% 50%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 150 60% 95%;
+
+    --warning: 35 100% 55%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 35 100% 95%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Subject color palette */
+    --subject-math: 210 100% 55%;
+    --subject-science: 150 60% 50%;
+    --subject-english: 280 60% 55%;
+    --subject-history: 35 100% 55%;
+    --subject-art: 320 60% 55%;
+    --subject-general: 230 25% 45%;
+
+    /* Interface elements */
+    --border: 250 30% 90%;
+    --input: 250 30% 96%;
+    --ring: 210 100% 55%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-success: linear-gradient(135deg, hsl(var(--success)), hsl(150 60% 70%));
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(250 50% 98%));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+
+    /* Shadows and effects */
+    --shadow-soft: 0 2px 8px hsl(230 25% 15% / 0.04);
+    --shadow-medium: 0 4px 16px hsl(230 25% 15% / 0.08);
+    --shadow-large: 0 8px 32px hsl(230 25% 15% / 0.12);
+    --shadow-primary: 0 4px 16px hsl(var(--primary) / 0.15);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  /* Custom utilities */
+  .gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .gradient-primary {
+    background: var(--gradient-primary);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-large {
+    box-shadow: var(--shadow-large);
+  }
+
+  .shadow-primary {
+    box-shadow: var(--shadow-primary);
+  }
+
+  .transition-smooth {
+    transition: var(--transition-smooth);
+  }
+
+  .transition-bounce {
+    transition: var(--transition-bounce);
+  }
+
+  /* Subject color classes */
+  .subject-math { color: hsl(var(--subject-math)); }
+  .bg-subject-math { background-color: hsl(var(--subject-math)); }
+  .border-subject-math { border-color: hsl(var(--subject-math)); }
+
+  .subject-science { color: hsl(var(--subject-science)); }
+  .bg-subject-science { background-color: hsl(var(--subject-science)); }
+  .border-subject-science { border-color: hsl(var(--subject-science)); }
+
+  .subject-english { color: hsl(var(--subject-english)); }
+  .bg-subject-english { background-color: hsl(var(--subject-english)); }
+  .border-subject-english { border-color: hsl(var(--subject-english)); }
+
+  .subject-history { color: hsl(var(--subject-history)); }
+  .bg-subject-history { background-color: hsl(var(--subject-history)); }
+  .border-subject-history { border-color: hsl(var(--subject-history)); }
+
+  .subject-art { color: hsl(var(--subject-art)); }
+  .bg-subject-art { background-color: hsl(var(--subject-art)); }
+  .border-subject-art { border-color: hsl(var(--subject-art)); }
+
+  /* Animations */
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.3s ease-out;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes slideUp {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+@keyframes scaleIn {
+  from { 
+    opacity: 0; 
+    transform: scale(0.9); 
+  }
+  to { 
+    opacity: 1; 
+    transform: scale(1); 
+  }
+}
